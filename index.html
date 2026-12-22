@@ -9,22 +9,33 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--wood:#6b4a2f;--wood2:#8a623f;--paper:#faf3e7;--ink:#3a2c1e;--accent:#c47b3a}
-*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:linear-gradient(180deg,#f3e6d0,var(--paper));color:var(--ink)}
+:root{--wood:#6b4a2f;--wood2:#8a623f;--paper:#faf3e7;--ink:#3a2c1e;--accent:#c47b3a;--amber:#9e6633;--deep:#6e4b32}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:linear-gradient(180deg,#f3e6d0,var(--paper));color:var(--ink)}
 h1,.card h2,.tag{font-family:"LXGW WenKai TC","Noto Serif TC","PingFang TC",serif}
 header{text-align:center;padding:56px 20px 32px}
 header img{width:150px;height:150px;object-fit:contain}
 h1{margin:12px 0 4px;font-size:clamp(28px,6vw,44px);letter-spacing:.12em;color:var(--wood)}
 .en{letter-spacing:.35em;font-size:13px;color:var(--wood2)}
 .tag{margin-top:18px;font-size:17px;line-height:1.8}
+.browse{display:inline-block;margin-top:14px;color:var(--deep);font-size:14px;letter-spacing:.08em;text-decoration:none;border-bottom:1px dashed var(--amber);padding-bottom:2px}
+.browse:hover{color:var(--amber);border-bottom-style:solid}
 main{max-width:960px;margin:0 auto;padding:12px 20px 48px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;scroll-margin-top:24px}
 .card{background:#fffdf8;border:1px solid #e5d3b3;border-radius:16px;padding:26px;box-shadow:0 6px 20px rgba(107,74,47,.10)}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#f6e8d2;color:var(--deep);border:1px solid #e0c69c;border-radius:999px;padding:4px 12px 4px 9px;font-size:12.5px;font-weight:500;letter-spacing:.06em;margin-bottom:14px}
+.badge svg{width:16px;height:16px;flex:none;color:var(--amber)}
 .card h2{margin:0 0 10px;color:var(--wood);font-size:22px}
-.card p{line-height:1.8;margin:0 0 16px}
-.card a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 20px;border-radius:999px}
+.card p{line-height:1.8;margin:0 0 16px;text-wrap:pretty}
+.card a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 30px;border-radius:999px}
+.card a.btn .arr{display:inline-block;margin-left:8px;transition:transform .2s}
+.card a.btn:hover .arr{transform:translateX(3px)}
 .contact{text-align:center;margin-top:44px;line-height:2}
+.contact a{color:var(--deep);text-decoration:underline dashed var(--amber) 1px;text-underline-offset:4px}
+.contact a:hover{color:var(--amber);text-decoration-style:solid}
 footer{text-align:center;padding:28px 20px 44px;font-size:13px;color:#8a7a63;line-height:1.9}
+footer .brand{color:var(--wood2)}
+footer .brand .en{display:block;margin-top:2px}
+footer .note{margin:18px auto 0;max-width:640px;font-size:12.5px;color:#a08b6d;line-height:1.8}
 </style>
 </head>
 <body>
@@ -33,15 +44,16 @@ footer{text-align:center;padding:28px 20px 44px;font-size:13px;color:#8a7a63;lin
 <h1>昱見暘光文創工作室</h1>
 <div class="en">YUYOUNG CREATIVE STUDIO</div>
 <p class="tag">把學習做成孩子願意打開的樣子，<br>把工具做成老師省時間的幫手。</p>
+<a class="browse" href="#works">免費作品集／瀏覽三大工具 ↓</a>
 </header>
 <main>
-<div class="cards">
-<section class="card"><h2>拾光線上學院</h2><p>國小數學線上學習：診斷、教學、練習與精熟檢核，每一課都有一隻怪獸守關，陪孩子一步一步學。</p><a href="https://learn.rishuntang.com/academy.html">前往學院</a></section>
-<section class="card"><h2>考試題庫產生器</h2><p>給學校老師的免費出卷工具：數學、國語、社會、自然、英語，依各出版社單元進度選題，考卷與答案卷分開列印。題目全為自編，非出版社官方產品。</p><a href="https://muse.ai/s/kao-shi-ti-ku-chan-sheng-qi-2-x0xp6xaxijxexoljxf/JTjqpOPXJO_HlV8WiS5LHWQVe5Yufhy7lpab1sZzk4c" target="_blank" rel="noopener">前往題庫</a></section>
-<section class="card"><h2>晨光鈴物語</h2><p>傳統 RPG 小遊戲：小鎮探索、迷宮冒險、回合戰鬥，與 40 隻 Q 版怪獸相遇。存檔可匯出／匯入，換手機、電腦也能搬移進度接著玩。</p><a href="https://muse.ai/s/chen-guang-ling-wu-yu-gong-kai-ban-vxa6xaxixamfzxqxz/rIl4WXytRtVqgZ2ZSELGSKZlGAEva-uSR2SsyUpMGJM" target="_blank" rel="noopener">開始冒險</a></section>
+<div class="cards" id="works">
+<section class="card"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>國小數學／親子共學</span><h2>拾光線上學院</h2><p>國小數學線上學習：診斷、教學、練習與精熟檢核，每一課都有一隻怪獸守關，陪孩子穩紮穩打。</p><a class="btn" href="https://learn.rishuntang.com/academy.html">前往學院<span class="arr">→</span></a></section>
+<section class="card"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>教師工具／免費出卷</span><h2>考試題庫產生器</h2><p>給學校老師的免費出卷工具：數學、國語、社會、自然、英語，依各出版社單元進度選題，考卷與答案卷分開列印。題目全為自編，非出版社官方產品。</p><a class="btn" href="https://muse.ai/s/kao-shi-ti-ku-chan-sheng-qi-2-x0xp6xaxijxexoljxf/JTjqpOPXJO_HlV8WiS5LHWQVe5Yufhy7lpab1sZzk4c" target="_blank" rel="noopener">前往題庫<span class="arr">→</span></a></section>
+<section class="card"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>RPG 遊戲／Q版冒險</span><h2>晨光鈴物語</h2><p>傳統 RPG 小遊戲：小鎮探索、迷宮冒險、回合戰鬥，與 40 隻 Q 版怪獸相遇。存檔可匯出／匯入，換手機、電腦也能搬移進度接著玩。</p><a class="btn" href="https://muse.ai/s/chen-guang-ling-wu-yu-gong-kai-ban-vxa6xaxijamfzxqxz/rIl4WXytRtVqgZ2ZSELGSKZlGAEva-uSR2SsyUpMGJM" target="_blank" rel="noopener">開始冒險<span class="arr">→</span></a></section>
 </div>
 <div class="contact">聯絡信箱：<a href="mailto:yuyoung@rishuntang.com">yuyoung@rishuntang.com</a></div>
 </main>
-<footer>昱見暘光文創工作室 YUYOUNG CREATIVE STUDIO<br>本站作品免費分享；題庫產生器為個人輔助工具，非康軒／翰林／南一等出版社官方產品，出版社名稱僅標示對應版本進度。</footer>
+<footer><div class="brand">昱見暘光文創工作室<span class="en">YUYOUNG CREATIVE STUDIO</span></div><p class="note">本站作品免費分享；題庫產生器為個人輔助工具，非康軒／翰林／南一等出版社官方產品，出版社名稱僅標示對應版本進度。</p></footer>
 </body>
 </html>
