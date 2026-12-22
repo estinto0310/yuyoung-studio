@@ -21,12 +21,12 @@ h1{margin:12px 0 4px;font-size:clamp(28px,6vw,44px);letter-spacing:.12em;color:v
 .browse:hover{color:var(--amber);border-bottom-style:solid}
 main{max-width:960px;margin:0 auto;padding:12px 20px 48px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;scroll-margin-top:24px}
-.card{background:#fffdf8;border:1px solid #e5d3b3;border-radius:16px;padding:26px;box-shadow:0 6px 20px rgba(107,74,47,.10)}
+.card{display:flex;flex-direction:column;align-items:flex-start;background:#fffdf8;border:1px solid #e5d3b3;border-radius:16px;padding:26px;box-shadow:0 6px 20px rgba(107,74,47,.10)}
 .badge{display:inline-flex;align-items:center;gap:6px;background:#f6e8d2;color:var(--deep);border:1px solid #e0c69c;border-radius:999px;padding:4px 12px 4px 9px;font-size:12.5px;font-weight:500;letter-spacing:.06em;margin-bottom:14px}
 .badge svg{width:16px;height:16px;flex:none;color:var(--amber)}
 .card h2{margin:0 0 10px;color:var(--wood);font-size:22px}
 .card p{line-height:1.8;margin:0 0 16px;text-wrap:pretty}
-.card a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 30px;border-radius:999px}
+.card a.btn{margin-top:auto;display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 30px;border-radius:999px}
 .card a.btn .arr{display:inline-block;margin-left:8px;transition:transform .2s}
 .card a.btn:hover .arr{transform:translateX(3px)}
 .contact{text-align:center;margin-top:44px;line-height:2}
@@ -35,7 +35,7 @@ main{max-width:960px;margin:0 auto;padding:12px 20px 48px}
 footer{text-align:center;padding:28px 20px 44px;font-size:13px;color:#8a7a63;line-height:1.9}
 footer .brand{color:var(--wood2)}
 footer .brand .en{display:block;margin-top:2px}
-footer .note{margin:18px auto 0;max-width:640px;font-size:12.5px;color:#a08b6d;line-height:1.8}
+footer .note{margin:18px auto 0;max-width:640px;font-size:12.5px;color:#75604a;line-height:1.8}
 </style>
 </head>
 <body>
